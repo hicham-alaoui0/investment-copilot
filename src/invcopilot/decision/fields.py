@@ -1,0 +1,24 @@
+"""Bloomberg Fields for Decision Scoring."""
+
+# Identity
+NAME = "NAME"
+SECTOR = "GICS_SECTOR_NAME"
+CURRENCY = "CRNCY"
+
+# Value Factors (Lower is Better generally, but we invert in scoring)
+PE_RATIO = "PE_RATIO"
+PB_RATIO = "PX_TO_BOOK_RATIO"
+EV_EBITDA = "EV_TO_EBITDA"
+
+# Quality Factors (Higher is Better)
+ROE = "RETURN_ON_EQUITY"
+PROF_MARGIN = "PROF_MARGIN"
+GROSS_MARGIN = "GROSS_MARGIN"
+DEBT_TO_EQUITY = "TOT_DEBT_TO_TOT_EQY" 
+
+# Market Data (History)
+PX_LAST = "PX_LAST"
+
+REQUIRED_FIELDS = [NAME, SECTOR, CURRENCY]
+VALUE_FIELDS = [PE_RATIO, PB_RATIO, EV_EBITDA]
+QUALITY_FIELDS = [ROE, PROF_MARGIN, GROSS_MARGIN]

@@ -1,0 +1,57 @@
+[project]
+name = "investment-copilot"
+version = "0.1.0"
+description = "Investment Copilot MVP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.30.0",
+    "pydantic-settings>=2.0.0",
+    "duckdb>=0.9.0",
+    "polars>=0.20.0",
+    "pandas>=2.0.0",
+    "httpx>=0.26.0",
+    "structlog>=24.0.0",
+    "python-json-logger>=2.0.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-ollama>=0.2.0",
+    "langgraph>=0.2.0",
+    "cvxpy>=1.4.0",
+    "reportlab>=4.0.0",
+    "ib_insync>=0.9.86",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "mypy",
+    "pytest",
+    "pre-commit",
+    "types-requests",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = []
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra -q"

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Investment Copilot - Production-grade investment assistant integrating Bloomberg, FactSet, and AI for algorithmic trading and market analysis.">
+    <meta name="keywords" content="investment, trading, bloomberg, factset, AI, algorithmic trading, quantitative finance">
+    <title>Investment Copilot - AI-Powered Trading Platform</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">📈</span>
+                <span class="logo-text">Investment Copilot</span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#platform">Platform</a></li>
+                <li><a href="#tech">Technology</a></li>
+                <li><a href="#setup">Get Started</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Production-Grade</span>
+                <span class="title-line gradient-text">Investment Intelligence</span>
+            </h1>
+            <p class="hero-subtitle">
+                AI-powered trading platform integrating Bloomberg, FactSet, and advanced machine learning 
+                for quantitative analysis and algorithmic execution.
+            </p>
+            <div class="hero-cta">
+                <a href="#setup" class="btn btn-primary">Get Started</a>
+                <a href="#features" class="btn btn-secondary">Explore Features</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-value">Multi-Source</div>
+                    <div class="stat-label">Data Integration</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">Real-Time</div>
+                    <div class="stat-label">Market Data</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">AI-Powered</div>
+                    <div class="stat-label">Analysis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title">Core Capabilities</h2>
+            <p class="section-subtitle">Enterprise-grade tools for professional traders and analysts</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Multi-Source Integration</h3>
+                    <p>Seamless connectivity to Bloomberg Terminal, FactSet APIs, and Interactive Brokers for comprehensive market coverage.</p>
+                    <ul class="feature-list">
+                        <li>Bloomberg API integration</li>
+                        <li>FactSet data feeds</li>
+                        <li>IBKR execution gateway</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Local LLM integration with Ollama for intelligent market insights and natural language queries.</p>
+                    <ul class="feature-list">
+                        <li>Natural language interface</li>
+                        <li>Automated research</li>
+                        <li>Smart recommendations</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Advanced Stock Picker</h3>
+                    <p>Sophisticated screening algorithms with multi-factor analysis and custom strategy backtesting.</p>
+                    <ul class="feature-list">
+                        <li>Multi-factor screening</li>
+                        <li>Strategy backtesting</li>
+                        <li>Performance analytics</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Paper Trading</h3>
+                    <p>Risk-free testing environment with Interactive Brokers paper account for strategy validation.</p>
+                    <ul class="feature-list">
+                        <li>Simulated execution</li>
+                        <li>Real market data</li>
+                        <li>Performance tracking</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Watchlist</h3>
+                    <p>Live streaming market data with customizable alerts and automated monitoring.</p>
+                    <ul class="feature-list">
+                        <li>Live price updates</li>
+                        <li>Custom alerts</li>
+                        <li>Multi-asset support</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Smart Discovery</h3>
+                    <p>Intelligent instrument search and field exploration across all connected data sources.</p>
+                    <ul class="feature-list">
+                        <li>Cross-source search</li>
+                        <li>Field explorer</li>
+                        <li>Data quality checks</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Execution Monitor</h3>
+                    <p>Real-time trade tracking with detailed analytics and performance attribution.</p>
+                    <ul class="feature-list">
+                        <li>Order flow analysis</li>
+                        <li>Execution quality</li>
+                        <li>Performance metrics</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Agent Chat</h3>
+                    <p>Interactive AI assistant for market research, data queries, and strategy development.</p>
+                    <ul class="feature-list">
+                        <li>Conversational interface</li>
+                        <li>Context-aware responses</li>
+                        <li>Multi-turn dialogue</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Overview -->
+    <section id="platform">
+        <div class="container">
+            <h2 class="section-title">Platform Architecture</h2>
+            <p class="section-subtitle">Built for performance, reliability, and scalability</p>
+            
+            <div class="platform-grid">
+                <div class="platform-card">
+                    <h3>🏗️ Modular Design</h3>
+                    <p>Clean separation between data providers, storage layer, and application logic for maximum flexibility.</p>
+                </div>
+                <div class="platform-card">
+                    <h3>⚙️ DuckDB Cache</h3>
+                    <p>High-performance analytical database for local caching and lightning-fast queries.</p>
+                </div>
+                <div class="platform-card">
+                    <h3>🔐 Security First</h3>
+                    <p>Role-based access control, session management, and secure credential handling.</p>
+                </div>
+                <div class="platform-card">
+                    <h3>📈 Streamlit UI</h3>
+                    <p>Modern, responsive interface with real-time updates and interactive visualizations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech">
+        <div class="container">
+            <h2 class="section-title">Technology Stack</h2>
+            <p class="section-subtitle">Enterprise integrations and cutting-edge AI</p>
+            
+            <div class="tech-categories">
+                <div class="tech-category">
+                    <h3>Data Sources</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-logo">BB</div>
+                            <span>Bloomberg Terminal</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">FS</div>
+                            <span>FactSet</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">IB</div>
+                            <span>Interactive Brokers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category">
+                    <h3>AI & Analytics</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-logo">🦙</div>
+                            <span>Ollama (Llama 3.2)</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">🦆</div>
+                            <span>DuckDB</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">🐼</div>
+                            <span>Pandas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category">
+                    <h3>Infrastructure</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-logo">🐍</div>
+                            <span>Python 3.11+</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">ST</div>
+                            <span>Streamlit</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-logo">🔧</div>
+                            <span>Conda</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Getting Started -->
+    <section id="setup">
+        <div class="container">
+            <h2 class="section-title">Quick Start</h2>
+            <p class="section-subtitle">Get up and running in minutes</p>
+            
+            <div class="setup-steps">
+                <div class="setup-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Environment Setup</h3>
+                        <div class="code-block">
+                            <button class="copy-btn" data-target="code-1" aria-label="Copy code">📋</button>
+                            <pre id="code-1"><code>conda create -n trading python=3.11
+conda activate trading
+pip install -e .</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setup-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Configuration</h3>
+                        <div class="code-block">
+                            <button class="copy-btn" data-target="code-2" aria-label="Copy code">📋</button>
+                            <pre id="code-2"><code>cp .env.example .env
+# Edit .env with your credentials
+# - Bloomberg API settings
+# - FactSet credentials
+# - IBKR connection details</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setup-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Local LLM Setup</h3>
+                        <div class="code-block">
+                            <button class="copy-btn" data-target="code-3" aria-label="Copy code">📋</button>
+                            <pre id="code-3"><code># Install Ollama from ollama.com
+ollama pull llama3.2:3b
+ollama serve</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setup-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Launch Application</h3>
+                        <div class="code-block">
+                            <button class="copy-btn" data-target="code-4" aria-label="Copy code">📋</button>
+                            <pre id="code-4"><code>streamlit run app/Home.py</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="setup-note">
+                <h4>📝 Note for Paper Trading</h4>
+                <p>For IBKR paper trading, download <a href="https://www.interactivebrokers.com/en/trading/ibgateway-stable.php" target="_blank">IB Gateway</a> and configure the API settings. Default paper trading port is <strong>4002</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section id="use-cases">
+        <div class="container">
+            <h2 class="section-title">Who It's For</h2>
+            
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <h3>📊 Quantitative Traders</h3>
+                    <p>Build, backtest, and deploy algorithmic strategies with institutional-grade data and execution infrastructure.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>💼 Portfolio Managers</h3>
+                    <p>Monitor positions, analyze performance, and execute trades across multiple accounts with comprehensive reporting.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🔬 Financial Analysts</h3>
+                    <p>Conduct deep research with access to Bloomberg and FactSet data, powered by AI-assisted analysis.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🎓 Trading Enthusiasts</h3>
+                    <p>Learn algorithmic trading with paper trading environment and professional-grade tools without risk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Investment Copilot</h4>
+                    <p>Production-grade investment intelligence platform</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://ollama.com" target="_blank">Ollama Documentation</a></li>
+                        <li><a href="https://www.interactivebrokers.com" target="_blank">Interactive Brokers</a></li>
+                        <li><a href="https://streamlit.io" target="_blank">Streamlit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li>Bloomberg API</li>
+                        <li>FactSet Integration</li>
+                        <li>DuckDB Analytics</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Investment Copilot. Built for professional traders.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
